@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+elf-analyzer
+audit
+parser
+main
+samples/vuln_test
+*.o
