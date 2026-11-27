@@ -59,3 +59,4 @@ parser
 main
 samples/vuln_test
 *.o
+samples/test1
